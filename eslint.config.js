@@ -17,6 +17,7 @@ export default antfu({
         semi: false,
     },
     rules: {
+        'antfu/reasonable-newline': 'off',
         'style/no-tabs': 'off',
         'style/no-mixed-spaces-and-tabs': ['error', 'smart-tabs'],
         'sort-imports': 'off',
