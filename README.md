@@ -296,11 +296,8 @@ zDate.parse('16/06/2026') // throws
 
 ## Development
 
-The published package targets Node.js 16 and up, as declared in `engines`. Working
-**on** this repository needs a newer runtime: `vitest` requires
-`^22.12.0 || ^24.0.0 || >=26.0.0` and `tsdown` requires
-`^22.18.0 || ^24.11.0 || >=26.0.0`, so use Node.js `^22.18`, `^24.11` or `>=26`.
-CI runs the latest 24.x.
+The published package requires Node.js 22 or newer. For development, use Node.js 26 LTS
+(`nvm use`) and pnpm 12. CI tests the latest releases of Node.js 22, 24 and 26.
 
 ```bash
 pnpm install
