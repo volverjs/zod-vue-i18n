@@ -296,8 +296,8 @@ zDate.parse('16/06/2026') // throws
 
 ## Development
 
-The published package requires Node.js 22 or newer. For development, use Node.js 26 LTS
-(`nvm use`) and pnpm 12. CI tests the latest releases of Node.js 22, 24 and 26.
+The published package supports Node.js 16 or newer with a compatible version of vue-i18n.
+For development, use Node.js 26 LTS (`nvm use`) and pnpm 12. CI tests Node.js 22, 24 and 26.
 
 ```bash
 pnpm install

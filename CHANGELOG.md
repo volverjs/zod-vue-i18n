@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.0.11] - 2026-12-16
+
+### Changed
+
+- Refreshed the Zod 3 and Zod 4 builds for both `@volverjs/zod-vue-i18n` and `zod-vue-i18n`. Both package names keep the same entry points, peer ranges and Node.js 16 minimum.
+
 ## [0.0.10] - 2026-09-17
 
 ### Fixed
@@ -128,6 +134,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `makeZodI18nMap` a function to use vue-i18n with zod validation error.
 
+[0.0.11]: https://github.com/volverjs/zod-vue-i18n/compare/v0.0.10...v0.0.11
 [0.0.10]: https://github.com/volverjs/zod-vue-i18n/compare/v0.0.9...v0.0.10
 [0.0.9]: https://github.com/volverjs/zod-vue-i18n/compare/v0.0.8...v0.0.9
 [0.0.8]: https://github.com/volverjs/zod-vue-i18n/compare/v0.0.7...v0.0.8
